@@ -1,0 +1,9 @@
+venv/
+Necto/
+replays/
+data/
+fastnet.so
+__pycache__/
+results/*/moments.npz
+results/*/facts.npz
+results/*/*_quick.*
